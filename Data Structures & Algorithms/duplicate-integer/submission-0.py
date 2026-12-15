@@ -8,4 +8,8 @@ class Solution:
             return False
         else:
             return True
-        
+    #another approach:
+        if len(nums)!=len(set(nums)):
+            return True
+        else:
+            Return False
